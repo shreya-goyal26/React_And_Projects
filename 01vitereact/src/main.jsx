@@ -2,8 +2,8 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import Chai from './chai.jsx'
-import React from 'react';
-import {jsx as _jsx} from "react/"
+import React from 'react'
+
 
 function Myapp() {
   
